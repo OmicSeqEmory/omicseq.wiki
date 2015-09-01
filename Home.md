@@ -1,6 +1,6 @@
 Welcome to the omicseq wiki!
 
-    [[FAQ]] &mdash; answers to frequently asked questions
+    [Visit GitHub!](https://www.github.com)
     Interactive online demos
     Project Ideas
 
