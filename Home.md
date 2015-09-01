@@ -4,4 +4,4 @@ Welcome to the omicseq wiki!
     Interactive online demos
     Project Ideas
 
-# Documentation
+## Documentation
