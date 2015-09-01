@@ -1,5 +1,6 @@
 Welcome to the omicseq wiki!
 
+[[FAQ]]
     [[FAQ]] 
     Interactive online demos
     Project Ideas
