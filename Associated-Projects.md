@@ -1,0 +1,1 @@
+This page will host information concerning projects associated and/or related to the OmicSeq technology
